@@ -1,0 +1,84 @@
+ 
+        body{
+            margin: 0;  
+            font-family: "Roboto", sans-serif;
+        }
+        .header{
+             background-color: #0171f9;
+             display: flex;
+             justify-content: space-between;
+             align-items: center;
+             padding: 10px 50px;
+             border-radius: 50px 50px 0 0px;
+        }
+        .header-links a {
+            color: white;
+            padding: 5 20px;
+            text-decoration: none;
+            border-radius: 15px;
+        }
+        .header-links a:hover {
+            background-color: #71b1fe;
+        }
+        .btn{
+            background-color: rgb(143, 69, 143);
+            color: white;
+            border: none;
+            padding: 5 20px;
+            border-radius: 15px;
+        }
+        .btn:hover {
+            background-color: rgb(175, 125, 175);
+            
+
+        }
+        .landing-page{
+            background-color: #0171f9 ;
+            display: flex;
+            justify-content: space-between;
+            padding: 25px 50px;
+            align-items: center;
+            color: white;
+            border-radius: 0 0 50px 50px;
+        }
+        .landing-page-left-section{
+            width: 800px;
+        }
+        .landing-page-left-section span{
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .search input{
+            border-radius: 50px;
+            border: none;
+            outline: none;
+            height: 30px;
+            padding: 0 10px;
+        }
+        .search button{
+            position: absolute;
+            left: 200px;
+            height: 30px;
+        }
+        .image-container img{
+            border-radius: 20px;
+            width: 500px;
+            height: 300px;
+
+        }
+        .players{
+            padding: 25px 50px;
+        }
+
+        .c-players{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .c-players h1{
+            margin-top: 0px;
+
+        }
+
+    
